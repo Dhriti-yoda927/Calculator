@@ -191,7 +191,7 @@ for i in range(10, -3, -3):
             value = border_buttons[index]
             index += 1
 
-        number = tk.Button(i/
+        number = tk.Button(
             root,
             text=f"{value}",
             height=5,
