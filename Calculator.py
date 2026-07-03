@@ -3,14 +3,16 @@ from tkinter import ttk
 
 
 root = tk.Tk()
-
+root.geometry("500x500")
 root.title("Calculator")
 
-root.geometry("300x1000")
+
 root.resizable(False,False)
 
 for col in range(4):
     root.grid_columnconfigure(col,weight = 1)
+for i in range(7):
+    root.grid_rowconfigure(i, weight=1)
 
 #setting my background as black
 root.configure(bg = "#000000")
@@ -173,12 +175,12 @@ def clear_expression():
     
 
 # Display area at the top of the calculator.
-D = tk.Frame(root, height=10, bg=grey)
-D.grid(row=0, column=0, columnspan=4, sticky="ew", pady=5)
-expression = tk.Label(D, text="", height=2, bg=grey, fg=neon_cyan, font=[2])
-expression.grid(column=0, row=0, columnspan=4, sticky="ew")
-display = tk.Label(D, text="", height=5, bg=grey, fg=neon_cyan, font=[5])
-display.grid(column=0, row=1, columnspan=4, sticky="ew")
+D = tk.Frame(root,bg=grey)
+D.grid(row=0, column=0, columnspan=4, sticky="nsew", pady=2)
+expression = tk.Label(D, text="",bg=grey, fg=neon_cyan, font=("Arial", 10))
+expression.grid(column=0, row=0, columnspan=4, sticky="nsew")
+display = tk.Label(D, text="", bg=grey, fg=neon_cyan, font=("Arial", 16))
+display.grid(column=0, row=1, columnspan=4, sticky="nsew")
 
 # Build the calculator buttons.
 border_buttons = ["1/x", "x²", "√x", "/", "x", "-", "+", "+/-", "0", ".", "="]
@@ -194,20 +196,19 @@ for i in range(10, -3, -3):
         number = tk.Button(
             root,
             text=f"{value}",
-            height=5,
-            width=10,
+            font=("Arial", 16),
             bg=neon_pink,
             fg="white",
             command=lambda v=value: disp(v),
         )
         # The grid layout is arranged to resemble a calculator keypad.
-        number.grid(row=abs(i - 10) // 3 + 1, column=j, sticky="w")
+        number.grid(row=abs(i - 10) // 3 + 1, column=j, sticky="nwse")
 
 # Extra buttons for clearing the full calculation or just the current input.
-tk.Button(root, text="C", height=5, width=10, bg=neon_pink, fg="white", command=clear).grid(
+tk.Button(root, text="C", font=("Arial", 16), bg=neon_pink, fg="white", command=clear).grid(
     row=6, column=0, columnspan=2, sticky="nwse"
 )
-tk.Button(root, text="CE", height=5, width=10, bg=neon_pink, fg="white", command=clear_expression).grid(
+tk.Button(root, text="CE", font=("Arial", 16), bg=neon_pink, fg="white", command=clear_expression).grid(
     row=6, column=2, columnspan=2, sticky="nwse"
 )
 
