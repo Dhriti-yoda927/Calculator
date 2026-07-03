@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
-import math as m
+
 
 root = tk.Tk()
 
@@ -41,7 +41,7 @@ def sp_operate(x,o):
         result = x ** 2
     elif i == 2:
         try:
-            result = m.sqrt(x)
+            result = x ** 0.5
         except ValueError:
             # If the square root is invalid, reset the display and show an error.
             clear_expression()
