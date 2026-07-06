@@ -2,7 +2,7 @@
 
 A simple desktop calculator built with Python and Tkinter.
 
-This was my first software project, created primarily to learn the fundamentals of GUI development in Python. Rather than building a feature-rich calculator, the main goal was to understand event-driven programming, widgets, layouts, user input handling, and application state management.
+This was my first software project, created primarily to learn the fundamentals of GUI development in Python. Rather than building a feature-rich calculator, the main goal was to understand event-driven programming, widgets, layouts, user input handling, and application state management
 
 ---
 
@@ -27,9 +27,25 @@ This was my first software project, created primarily to learn the fundamentals 
 
 ---
 
+# Screenshots
+
+### Calculator Interface
+
+![Calculator Interface](screenshots/calculator.png)
+
+### Entering an Expression
+
+![Expression Example](screenshots/expression.png)
+
+### Displaying the Result
+
+![Result Example](screenshots/result.png)
+
+---
+
 # Technologies Used
 
-* Python (I have used python 3.14-64)
+* Python 3.14 (64-bit)
 * Tkinter
 
 
@@ -39,7 +55,9 @@ This was my first software project, created primarily to learn the fundamentals 
 
 ## Prerequisites
 
-* Python 3 installed on your system
+- Python 3.x installed on your system
+- Tkinter (included with most standard Python installations)
+
 
 ## Installation
 
@@ -68,7 +86,12 @@ python Calculator.py
 ```text
 Calculator/
 ├── Calculator.py
-└── README.md
+├── README.md
+├── LICENSE
+└── screenshots/
+    ├── calculator.png
+    ├── expression.png
+    └── result.png
 ```
 
 ---
