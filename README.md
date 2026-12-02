@@ -2,7 +2,7 @@
 
 A simple desktop calculator built with Python and Tkinter.
 
-This was my first software project, created primarily to learn the fundamentals of GUI development in Python. Rather than building a feature-rich calculator, the main goal was to understand event-driven programming, widgets, layouts, user input handling, and application state management
+This was my first software project, created primarily to learn the fundamentals of GUI development in Python. Rather than building a feature-rich calculator, the main goal was to understand how to implement graphical user interface using the Tkinter library
 
 ---
 
@@ -101,9 +101,7 @@ Calculator/
 This project helped me gain practical experience with:
 
 * Building desktop applications using Tkinter
-* Event-driven programming
 * GUI design principles
-* Managing application state
 * Input validation and error handling
 * Organizing a small Python project
 
